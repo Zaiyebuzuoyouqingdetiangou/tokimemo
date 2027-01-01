@@ -15,9 +15,10 @@
 
 ## 第三方组件
 
-公开发布的运行文件附带以下第三方开源组件，只用于解压插件自带的文字表：
+公开发布的运行文件附带以下第三方开源组件：
 
-- pako 1.0.11（解压缩）—— MIT License
+- 悠哉字体 Yozai Medium（手书里的手写体，`assets/hand.woff2`、`assets/hand-more.woff2`）—— SIL Open Font License 1.1。Copyright (C) 2020 LXGW. Original Font Data Copyright (C) Y.OzVox. 只分成了两个文件并压缩，字形没有改动，许可全文见 `assets/hand-license.txt`。
+- pako 1.0.11（解压缩，只用于解压插件自带的文字表）—— MIT License
 
 ```
 (The MIT License)
